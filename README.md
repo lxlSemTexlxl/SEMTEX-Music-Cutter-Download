@@ -1,72 +1,60 @@
-SEMTEX MUSIC CUTTER
+# SEMTEX MUSIC CUTTER
 
-Cut. Enhance. Transform.
+**CUT. ENHANCE. TRANSFORM.**
 
-SEMTEX Music Cutter is a powerful audio editing and mastering application designed for DJs, music creators, IMVU creators and hard dance enthusiasts.
+A powerful audio editing and mastering application designed for DJs, IMVU creators and hard dance enthusiasts.
 
-Featuring a custom red and black interface, SEMTEX combines intuitive audio cutting, advanced mastering and AI-powered vocal processing into one application.
+---
 
-Features
+## FEATURES
 
-Audio Cutter — Easily split, trim and manage audio tracks.
+- Advanced Audio Cutter
+- Music Downloader
+- RAW Kick Engine V2
+- FX / Mastering Studio
+- Vocal FX Studio
+- Epic Male & Female Voices
+- Dark Whisper & Cinematic Effects
+- IMVU CHKN Maker
+- Automatic 1.95 MB OGG Optimisation
+- Automatic Software Updates
 
-Music Downloader — Import supported online audio that you have permission to download.
+---
 
-RAW Kick Engine V2 — Enhance kick punch, attack, distortion and bass.
+## DOWNLOAD & INSTALLATION
 
-Mastering Studio — Custom EQ, loudness and peak limiting.
+1. Download the installer from Releases.
+2. Extract the ZIP file.
+3. Run `INSTALL.bat`.
+4. Choose your installation folder.
+5. Activate your licence.
 
-AI Vocal Studio — Separate and transform vocals independently.
+---
 
-Cinematic Voices — Epic Male, Epic Female, Dark God and more.
+## LICENSING
 
-Vocal Effects — Dark Whisper, reverb, echo and cinematic layering.
+A valid activation key is required.
 
-IMVU CHKN Maker — Create ready-to-import music products.
+Each licence is restricted to one computer.
 
-OGG Export — Automatic optimisation for IMVU's 1.95 MB limit.
+Contact SEMTEX for purchasing information.
 
-Automatic Updates — Receive new features directly through the application.
+---
 
+## SYSTEM REQUIREMENTS
 
+- Windows 10 / 11 (64-bit)
+- Internet connection
+- NVIDIA GPU recommended
 
+---
 
-Download & Installation
-
-Download the official installer from the Releases section.
-
-Extract the downloaded ZIP file.
-
-Run INSTALL.bat.
-
-Choose your installation location.
-
-Launch SEMTEX Music Cutter and activate your licence.
-
-
-
-
-
-Licence
-
-SEMTEX Music Cutter requires a valid activation key. Each licence is restricted to one computer.
-
-Contact SEMTEX directly for purchasing and activation information.
-
-System Requirements
-
-Windows 10 or 11 (64-bit).
-
-Internet connection for installation, updates.
-
-Sufficient storage for AI models and audio processing.
-
-Dedicated NVIDIA graphics card recommended for faster AI vocal processing.
-
-Copyright
+## COPYRIGHT
 
 © 2026 SEMTEX. All rights reserved.
 
-Unauthorised redistribution, resale, rebranding or modification of proprietary SEMTEX components is prohibited.
+Unauthorised redistribution, resale and rebranding are prohibited.
 
-Built for creators. Designed for the harder styles.
+---
+
+**BUILT FOR CREATORS. DESIGNED FOR THE HARDER STYLES.**
