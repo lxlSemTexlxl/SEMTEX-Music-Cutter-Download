@@ -28,6 +28,9 @@ OGG Export — Automatic optimisation for IMVU's 1.95 MB limit.
 
 Automatic Updates — Receive new features directly through the application.
 
+
+
+
 Download & Installation
 
 Download the official installer from the Releases section.
@@ -39,6 +42,10 @@ Run INSTALL.bat.
 Choose your installation location.
 
 Launch SEMTEX Music Cutter and activate your licence.
+
+
+
+
 
 Licence
 
